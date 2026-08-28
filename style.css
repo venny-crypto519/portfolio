@@ -1,0 +1,187 @@
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Whole website */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #d66b91;
+    color: black;
+
+    font-family: "Patrick Hand", "Comic Sans MS", cursive;
+}
+
+
+/* Main area */
+.container {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: flex-start;
+
+    padding: 98px 32px;
+}
+
+
+/* Profile picture */
+.profile {
+    width: 300px;
+    height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    flex-shrink: 0;
+}
+
+
+/* Right side */
+.content {
+    width: 100%;
+
+    text-align: center;
+
+    margin-left: 30px;
+}
+
+
+/* Name */
+h1 {
+    color: #800080;
+
+    font-size: 70px;
+
+    line-height: 1;
+
+    margin-top: 5px;
+    margin-bottom: 80px;
+
+    font-weight: bold;
+}
+
+
+/* Navigation */
+nav {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 70px;
+
+    margin-bottom: 30px;
+}
+
+
+nav a {
+    color: #800080;
+
+    text-decoration: none;
+
+    font-size: 30px;
+
+    font-weight: bold;
+}
+
+
+nav a:hover {
+    color: black;
+}
+
+
+/* About Me text */
+#about {
+    max-width: 1050px;
+
+    margin: auto;
+}
+
+
+#about p {
+    font-size: 30px;
+
+    font-weight: bold;
+
+    line-height: 1.18;
+}
+
+
+/* Portfolio section */
+.portfolio {
+    min-height: 100vh;
+
+    text-align: center;
+
+    padding: 100px 30px;
+}
+
+
+.portfolio h2 {
+    color: #800080;
+
+    font-size: 60px;
+
+    margin-bottom: 30px;
+}
+
+
+.portfolio p {
+    font-size: 28px;
+
+    font-weight: bold;
+}
+
+
+/* Phone/tablet */
+@media (max-width: 800px) {
+
+    .container {
+        flex-direction: column;
+
+        align-items: center;
+
+        padding: 50px 20px;
+    }
+
+
+    .profile {
+        width: 240px;
+        height: 240px;
+
+        margin-bottom: 35px;
+    }
+
+
+    .content {
+        margin-left: 0;
+    }
+
+
+    h1 {
+        font-size: 48px;
+
+        margin-bottom: 45px;
+    }
+
+
+    nav {
+        gap: 35px;
+    }
+
+
+    nav a {
+        font-size: 25px;
+    }
+
+
+    #about p {
+        font-size: 23px;
+    }
+}
